@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f0;
+  --foreground: #2d342c;
+  --surface: rgba(255, 255, 255, 0.84);
+  --muted: #667160;
+  --accent: #667f5e;
+  --brand-olive: #667f5e;
+  --brand-olive-deep: #556a4f;
+  --brand-gold: #d8b452;
+  --brand-gold-deep: #b7902f;
+  --brand-gold-soft: #f8f0d8;
+  --brand-line: rgba(122, 139, 109, 0.22);
+  --brand-ink-soft: #596257;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(216, 180, 82, 0.1), transparent 24%),
+    linear-gradient(180deg, #f9f5ed 0%, #fffdf8 42%, #eef2e8 100%);
+  color: var(--foreground);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.52), rgba(255, 255, 255, 0.52)),
+    radial-gradient(circle at 1px 1px, rgba(102, 127, 94, 0.08) 1px, transparent 0);
+  background-size: auto, 28px 28px;
+  opacity: 0.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+table {
+  border-collapse: collapse;
+}
